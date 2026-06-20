@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" id="app-html" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INCA-TECH </title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body class="text-slate-200 min-h-screen relative overflow-x-hidden">
+
+    <div class="fixed inset-0 z-0 pointer-events-none opacity-[0.06] flex flex-col justify-around py-12 overflow-hidden select-none">
+        <div class="marquee-track-1 gap-8 text-cyan-400 font-orbitron text-sm tracking-widest font-bold">
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-cyan-500/20">&lt;div id="IT_CORE_COMMITTEE"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-cyan-500/20">&lt;section class="HR_RESOURCES_NEXUS"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-cyan-500/20">&lt;span id="PR_MEDIA_REACH"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-cyan-500/20">&lt;div class="QUALITY_MANAGEMENT_QM"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-cyan-500/20">&lt;header id="BUSINESS_DEVELOPMENT_BD"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-cyan-500/20">&lt;div id="IT_CORE_COMMITTEE"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-cyan-500/20">&lt;section class="HR_RESOURCES_NEXUS"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-cyan-500/20">&lt;span id="PR_MEDIA_REACH"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-cyan-500/20">&lt;div class="QUALITY_MANAGEMENT_QM"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-cyan-500/20">&lt;header id="BUSINESS_DEVELOPMENT_BD"&gt;</span>
+        </div>
+        <div class="marquee-track-2 gap-8 text-fuchsia-400 font-orbitron text-sm tracking-widest font-bold">
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-fuchsia-500/20">&lt;meta name="HR_HUMAN_CAPITAL"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-fuchsia-500/20">&lt;button class="IT_SYSTEM_ARCHITECT"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-fuchsia-500/20">&lt;link rel="PR_PUBLIC_RELATIONS"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-fuchsia-500/20">&lt;main id="QM_EVALUATION_ENG"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-fuchsia-500/20">&lt;footer class="BD_GROWTH_DIVISION"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-fuchsia-500/20">&lt;meta name="HR_HUMAN_CAPITAL"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-fuchsia-500/20">&lt;button class="IT_SYSTEM_ARCHITECT"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-fuchsia-500/20">&lt;link rel="PR_PUBLIC_RELATIONS"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-fuchsia-500/20">&lt;main id="QM_EVALUATION_ENG"&gt;</span>
+            <span class="bg-slate-900/80 px-4 py-2 rounded-xl border border-fuchsia-500/20">&lt;footer class="BD_GROWTH_DIVISION"&gt;</span>
+        </div>
+    </div>
+
+    <div class="absolute w-[300px] md:w-[600px] h-[300px] md:h-[600px] bg-cyan-500/5 rounded-full blur-[140px] top-[-10%] left-[-10%] pointer-events-none"></div>
+    <div class="absolute w-[300px] md:w-[600px] h-[300px] md:h-[600px] bg-fuchsia-500/5 rounded-full blur-[140px] bottom-[10%] right-[-10%] pointer-events-none"></div>
+
+    <div id="security-gate-overlay" class="fixed inset-0 z-50 bg-slate-950/90 blur-overlay flex items-center justify-center p-4">
+        <div class="glass-panel-neon rounded-3xl p-6 md:p-8 w-full max-w-md text-center relative border-cyan-500/40">
+            <div class="w-16 h-16 bg-cyan-500/10 border border-cyan-500/30 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-[0_0_30px_rgba(6,182,212,0.2)]">
+                <i data-lucide="shield-alert" class="w-8 h-8 text-cyan-400"></i>
+            </div>
+            <h2 class="font-orbitron text-xl font-black tracking-widest text-white mb-3">SYSTEM SECURITY NOTICE</h2>
+            
+            <p class="text-xs text-slate-300 leading-relaxed font-cairo mb-6">
+                أنت الآن تتصفح الموقع بصفة <span class="text-amber-400 font-bold">"مشاهد فقط"</span>. لتتمكن من رفع الملفات وتعديل البيانات واستخدام لوحة التحكم بكامل صلاحياتها، يرجى كتابة الرمز السري الخاص بالمهندس يوسف شاهين.
+            </p>
+
+            <div class="space-y-3 text-left">
+                <input type="password" id="gate-password-input" placeholder="••••••••" class="w-full bg-slate-900/80 border border-slate-800 focus:border-cyan-500 rounded-xl px-4 py-3 text-center text-sm tracking-widest text-white outline-none transition font-orbitron">
+                <button onclick="verifyGateCredentials()" class="w-full bg-gradient-to-r from-cyan-600 to-cyan-500 text-slate-950 font-bold py-3 rounded-xl hover:from-cyan-500 hover:to-cyan-400 text-xs tracking-widest uppercase transition shadow-lg cursor-pointer">
+                    Authenticate Session
+                </button>
+                <button onclick="bypassAsObserver()" class="w-full bg-slate-900 text-slate-400 hover:text-white border border-slate-800 py-2.5 rounded-xl text-xs transition cursor-pointer">
+                    Continue as Observer Only
+                </button>
+            </div>
+
+            <div id="gate-error-payload" class="hidden mt-6 p-4 bg-rose-500/10 border border-rose-500/30 rounded-xl text-right">
+                <p class="text-xs text-rose-400 font-cairo font-semibold leading-relaxed">
+                    حاسك كدا بتحاول تكتب باسور من دماغك! 🤔 خذ رقم البشمهندس هيديك الباسورد الاوريجينال:
+                </p>
+                <div class="mt-2 flex items-center justify-center gap-2 text-white font-orbitron text-sm font-black">
+                    <i data-lucide="phone-call" class="w-4 h-4 text-rose-400"></i>
+                    <span>01211209563</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="loading-screen" class="fixed inset-0 z-40 bg-slate-950 flex flex-col items-center justify-center transition-all duration-1000 ease-out hidden">
+        <div class="relative flex flex-col items-center text-center px-4 w-full max-w-sm">
+            <div class="mb-6 w-full flex justify-center">
+                <img src="011-edited.png" alt="INCA Loading Asset" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'64\' height=\'64\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'%2306b6d4\' stroke-width=\'1.5\'><path d=\'M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5\'/></svg>'" class="max-w-[180px] max-h-[180px] object-contain animate-pulse">
+            </div>
+            <div id="loader-brand" class="mb-8">
+                <h1 class="font-orbitron text-2xl font-black tracking-[0.3em] text-white uppercase">INCA-TECH</h1>
+                <p class="text-[10px] tracking-[0.5em] text-cyan-400/70 font-semibold uppercase mt-2">SECURE ENGINE HUB</p>
+            </div>
+            <div class="w-full max-w-[240px] bg-slate-900 h-[2px] rounded-full overflow-hidden border border-white/5 relative">
+                <div id="progress-bar" class="h-full bg-gradient-to-r from-cyan-500 to-fuchsia-500 w-0 transition-all duration-200"></div>
+            </div>
+            <div class="mt-3 flex items-center gap-2 text-slate-400 font-orbitron text-xs tracking-widest">
+                <span id="loading-status">INITIALIZING MATRIX</span>
+                <span id="progress-percent" class="text-cyan-400 font-bold">0%</span>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="dashboard-ui" class="hidden opacity-0 transition-opacity duration-1000 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 md:py-8 relative z-10">
+        
+        <header class="glass-panel rounded-3xl p-6 mb-8 flex flex-col lg:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-5 text-center lg:text-left flex-col lg:flex-row">
+                <div class="flex items-center justify-center shrink-0">
+                    <img id="initiative-logo" src="011-edited.png" alt="INCA Logo" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'48\' height=\'48\' viewBox=\'0 0 24 24\' fill=\'none\' stroke=\'%2306b6d4\' stroke-width=\'2\'><path d=\'M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5\'/></svg>'" class="max-w-[90px] max-h-[90px] object-contain">
+                </div>
+                <div>
+                    <div class="flex items-center justify-center lg:justify-start gap-3">
+                        <h2 class="font-orbitron text-2xl md:text-3xl font-black tracking-wider text-white">INCA-TECH</h2>
+                        <span id="session-badge" class="px-2 py-0.5 text-[10px] font-orbitron font-bold tracking-widest bg-amber-500/10 border border-amber-500/30 rounded text-amber-500">OBSERVER MODE</span>
+                    </div>
+                    <p class="text-sm text-slate-400 mt-1" data-en="System status nominal. Data pipeline synced securely." data-ar="حالة النظام مثالية. تم مزامنة مستودع البيانات بنجاح.">System status nominal. Data pipeline synced securely.</p>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 w-full lg:w-auto justify-center">
+                <button onclick="toggleSystemLanguage()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-900 text-slate-200 text-xs font-bold border border-slate-800 hover:scale-105 transition cursor-pointer">
+                    <i data-lucide="languages" class="w-4 h-4 text-cyan-500"></i>
+                    <span id="lang-btn-text">العربية</span>
+                </button>
+
+                <button id="main-upload-btn" disabled onclick="document.getElementById('file-input').click()" class="flex items-center gap-2 bg-slate-800 text-slate-500 font-bold px-4 py-2.5 rounded-xl transition text-xs opacity-50 cursor-not-allowed">
+                    <i data-lucide="file-spreadsheet" class="w-4 h-4"></i>
+                    <span data-en="Import Data Sheet" data-ar="رفع ملف البيانات">Import Data Sheet</span>
+                </button>
+                <input type="file" id="file-input" accept=".xlsx, .xls, .csv" class="hidden" onchange="handleFileImport(event)">
+                
+                <button id="main-sandbox-btn" disabled onclick="generateDemoData()" class="flex items-center gap-2 bg-slate-900 text-slate-500 border border-slate-800 font-medium px-4 py-2.5 rounded-xl transition text-xs opacity-50 cursor-not-allowed">
+                    <i data-lucide="cpu" class="w-4 h-4"></i>
+                    <span data-en="Sandbox Simulation" data-ar="بيانات تجريبية">Sandbox Simulation</span>
+                </button>
+            </div>
+        </header>
+
+        <section class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+            <div class="glass-panel rounded-2xl p-5 relative overflow-hidden">
+                <p class="text-xs font-semibold uppercase tracking-widest text-slate-400" data-en="Total Pipeline" data-ar="إجمالي المتقدمين">Total Pipeline</p>
+                <h3 id="stat-total" class="font-orbitron text-2xl md:text-3xl font-extrabold text-white mt-2">00</h3>
+            </div>
+            <div class="glass-panel rounded-2xl p-5 relative overflow-hidden">
+                <p class="text-xs font-semibold uppercase tracking-widest text-slate-400" data-en="Review Required" data-ar="قيد المراجعة">Review Required</p>
+                <h3 id="stat-pending" class="font-orbitron text-2xl md:text-3xl font-extrabold text-amber-500 mt-2">00</h3>
+            </div>
+            <div class="glass-panel rounded-2xl p-5 relative overflow-hidden">
+                <p class="text-xs font-semibold uppercase tracking-widest text-slate-400" data-en="Cleared/Accepted" data-ar="المقبولين">Cleared/Accepted</p>
+                <h3 id="stat-accepted" class="font-orbitron text-2xl md:text-3xl font-extrabold text-emerald-500 mt-2">00</h3>
+            </div>
+            <div class="glass-panel rounded-2xl p-5 relative overflow-hidden">
+                <p class="text-xs font-semibold uppercase tracking-widest text-slate-400" data-en="Decommissioned" data-ar="المرفوضين">Decommissioned</p>
+                <h3 id="stat-rejected" class="font-orbitron text-2xl md:text-3xl font-extrabold text-rose-500 mt-2">00</h3>
+            </div>
+        </section>
+
+        <div class="glass-panel rounded-2xl p-4 mb-6 flex flex-col lg:flex-row items-center gap-4 justify-between">
+            <div class="relative w-full lg:max-w-md">
+                <i data-lucide="search" class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 w-4 h-4"></i>
+                <input type="text" id="search-query" oninput="executeDataFiltering()" placeholder="Search by name, university, phone..." class="w-full bg-slate-900/80 border border-slate-800 text-slate-200 focus:border-cyan-500 rounded-xl pl-10 pr-4 py-2.5 text-xs outline-none transition">
+            </div>
+            <div class="w-full lg:w-auto flex justify-end">
+                <select id="filter-status" onchange="executeDataFiltering()" class="w-full lg:w-auto bg-slate-900/80 border border-slate-800 text-slate-300 rounded-xl px-4 py-2.5 text-xs outline-none">
+                    <option value="ALL" data-en="All Statuses" data-ar="جميع الحالات التشغيلية">All Statuses</option>
+                    <option value="Pending" data-en="Pending Review" data-ar="قيد المراجعة">Pending Review</option>
+                    <option value="Accepted" data-en="Accepted Status" data-ar="مقبول">Accepted Status</option>
+                    <option value="Rejected" data-en="Rejected Status" data-ar="مرفوض">Rejected Status</option>
+                </select>
+            </div>
+        </div>
+
+        <main class="glass-panel rounded-2xl overflow-hidden mb-6">
+            <div class="w-full overflow-x-auto">
+                <table class="w-full text-left border-collapse min-w-[800px]">
+                    <thead>
+                        <tr class="border-b border-slate-800/80 bg-slate-900/40 text-slate-400 font-orbitron text-xs tracking-wider uppercase">
+                            <th class="px-6 py-4 font-semibold text-right font-cairo" data-en="Full Arabic Name" data-ar="الاسم بالكامل">Full Arabic Name</th>
+                            <th class="px-6 py-4 font-semibold" data-en="Contact Information" data-ar="بيانات الاتصال">Contact Information</th>
+                            <th class="px-6 py-4 font-semibold" data-en="Academic Background" data-ar="الخلفية الأكاديمية">Academic Background</th>
+                            <th class="px-6 py-4 font-semibold text-center" data-en="Innovation Track" data-ar="مسار الابتكار">Innovation Track</th>
+                            <th class="px-6 py-4 font-semibold text-center" data-en="System Status" data-ar="حالة النظام">System Status</th>
+                            <th class="px-6 py-4 font-semibold text-right" data-en="Operational Exec" data-ar="الإجراءات">Operational Exec</th>
+                        </tr>
+                    </thead>
+                    <tbody id="applicant-rows" class="divide-y divide-slate-800/40 text-xs">
+                        <tr>
+                            <td id="table-placeholder-cell" colspan="6" class="px-6 py-20 text-center text-slate-400" data-en="Please unlock administrator privileges using password to upload data sheets." data-ar="برجاء فتح صلاحيات المسؤول أولاً باستخدام الباسورد لتتمكن من رفع البيانات وتشغيل النظام.">
+                                Please unlock administrator privileges using password to upload data sheets.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="px-6 py-4 border-t border-slate-800/40 bg-slate-900/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+                <div id="pagination-metrics">Displaying 0 - 0 of 0</div>
+                <div class="flex items-center gap-2">
+                    <button onclick="changePage(-1)" id="btn-prev" disabled class="p-2 rounded-lg bg-slate-900 border border-slate-800 disabled:opacity-40 cursor-pointer text-white">
+                        <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                    </button>
+                    <span id="page-num" class="font-orbitron font-bold text-cyan-500 px-3">1</span>
+                    <button onclick="changePage(1)" id="btn-next" disabled class="p-2 rounded-lg bg-slate-900 border border-slate-800 disabled:opacity-40 cursor-pointer text-white">
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <div id="details-modal" class="fixed inset-0 z-50 bg-slate-950/80 blur-overlay flex items-center justify-center hidden p-4 opacity-0 transition-opacity duration-300">
+            <div class="glass-panel-neon rounded-2xl w-full max-w-2xl overflow-hidden relative shadow-2xl transform scale-95 transition-transform duration-300">
+                <div class="px-6 py-4 bg-slate-900 text-white border-b border-slate-800 flex items-center justify-between">
+                    <span class="font-orbitron text-xs tracking-widest font-bold text-cyan-400" data-en="APPLICANT DETAIL DOSSIER" data-ar="ملف تفاصيل المتقدم المعني">APPLICANT DETAIL DOSSIER</span>
+                    <button onclick="closeModal()" class="text-slate-400 hover:text-white transition cursor-pointer"><i data-lucide="x" class="w-5 h-5"></i></button>
+                </div>
+                <div class="p-6 space-y-4 max-h-[75vh] overflow-y-auto text-slate-300">
+                    <div class="border-b border-slate-800 pb-3">
+                        <h3 id="modal-name" class="text-2xl font-bold font-cairo text-white text-right"></h3>
+                        <p id="modal-meta" class="text-xs text-cyan-400 mt-1 text-right font-orbitron"></p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-slate-100">
+                        <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+                            <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1" data-en="Knowledge of INCA-TECH" data-ar="ماذا يعرف عن المبادرة؟">Knowledge of INCA-TECH</span>
+                            <p id="modal-knowledge-inca" class="text-sm font-light"></p>
+                        </div>
+                        <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
+                            <span class="text-[10px] uppercase font-bold text-slate-400 block mb-1" data-en="Knowledge of Round Track" data-ar="ماذا يعرف عن الround؟">Knowledge of Round Track</span>
+                            <p id="modal-knowledge-round" class="text-sm font-light"></p>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-slate-900/60 rounded-xl border border-slate-800">
+                        <span class="text-[10px] uppercase font-bold text-cyan-500 block mb-1" data-en="Innovative Project Concept Pitch" data-ar="تفاصيل الفكرة الابتكارية">Innovative Project Concept Pitch</span>
+                        <p id="modal-project" class="text-sm font-light"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="developer-panel" class="hidden glass-panel-neon rounded-2xl p-6 mb-8 border-cyan-500/40 relative overflow-hidden transition-all duration-500 transform translate-y-4 opacity-0">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <div class="w-3 h-3 rounded-full bg-cyan-500 animate-pulse"></div>
+                    <h3 class="font-orbitron text-sm md:text-base font-bold tracking-widest text-white" data-en="AUTHORIZED DEVELOPER PANEL" data-ar="لوحة التحكم البرمجية المؤمنة للمطور">AUTHORIZED DEVELOPER PANEL</h3>
+                </div>
+                <button onclick="toggleDevPanel(false)" class="text-slate-400 hover:text-rose-500 transition cursor-pointer"><i data-lucide="power" class="w-5 h-5"></i></button>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-slate-900/50 rounded-xl p-4 border border-emerald-500/30">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                        <span class="text-xs font-bold font-orbitron text-emerald-500 flex items-center gap-2">
+                            <i data-lucide="check-square" class="w-4 h-4"></i> ACCEPTED ROSTER
+                        </span>
+                        <button onclick="exportSheetSpecific('Accepted')" class="text-xs bg-emerald-500 text-slate-950 px-3 py-1.5 rounded-lg font-bold transition flex items-center gap-1.5 cursor-pointer">
+                            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                            <span data-en="Download Accepted Excel" data-ar="تحميل ملف المقبولين Excel">Download Accepted Excel</span>
+                        </button>
+                    </div>
+                    <div id="dev-accepted-list" class="space-y-2 max-h-48 overflow-y-auto pr-2 text-xs">
+                        <p class="italic text-slate-400" data-en="No repository records matching current configuration parameters." data-ar="لا يوجد متقدمين مقبولين حالياً بمستودع الحفظ الحالي.">No repository records matching current configuration parameters.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900/50 rounded-xl p-4 border border-rose-500/30">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                        <span class="text-xs font-bold font-orbitron text-rose-500 flex items-center gap-2">
+                            <i data-lucide="x-octagon" class="w-4 h-4"></i> REJECTED ARCHIVE
+                        </span>
+                        <button onclick="exportSheetSpecific('Rejected')" class="text-xs bg-rose-500 text-slate-950 px-3 py-1.5 rounded-lg font-bold transition flex items-center gap-1.5 cursor-pointer">
+                            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                            <span data-en="Download Rejected Excel" data-ar="تحميل ملف المرفوضين Excel">Download Rejected Excel</span>
+                        </button>
+                    </div>
+                    <div id="dev-rejected-list" class="space-y-2 max-h-48 overflow-y-auto pr-2 text-xs">
+                        <p class="italic text-slate-400" data-en="No repository records matching current configuration parameters." data-ar="لا يوجد متقدمين مرفوضين حالياً بمستودع الحفظ الحالي.">No repository records matching current configuration parameters.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="mt-16 border-t border-slate-900 pt-8 text-center">
+            <div class="text-xs text-slate-500 font-light">
+                Designed & Developed By
+                <span onclick="registerSignatureClick()" class="block font-orbitron text-lg font-black tracking-[0.25em] text-white mt-1 hover:text-cyan-500 transition duration-300 cursor-pointer select-none active:scale-95">
+                    YOUSEF SHAHEEN
+                </span>
+            </div>
+            <div class="mt-3 flex items-center justify-center gap-2 text-xs font-orbitron text-slate-500">
+                <i data-lucide="phone" class="w-3.5 h-3.5 text-cyan-500"></i>
+                <span class="tracking-widest">01211209563</span>
+            </div>
+        </footer>
+
+    </div>
+<script src="js.js"></script>
+   
+</body>
+</html>
